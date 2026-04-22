@@ -1,0 +1,14 @@
+astroid
+colorama
+cursor
+halo
+isort
+log-symbols
+mccabe
+pycryptodome
+pylint
+pyperclip
+six
+spinners
+termcolor
+wrapt
